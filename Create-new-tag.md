@@ -1,0 +1,42 @@
+## How to create new tags?
+To create new rewards simply follow the following format:\
+```java
+Tags:
+  #Tag identifier. This MUST BE UNIQUE for the same tag.
+  #You can setup your tags in one server and then copy tags.yml
+  #to others. Make sure they are the same in all server.
+  new-tag:
+    #You can use any material you want. Due to API changes and to be able to keep compatibility 1.8 - 1.16 durability
+    #is not supported in any version. Only materials. You can also use "CUSTOM_HEAD" to make the item a custom head with texture.
+    #If "CUSTOM_HEAD" is necessary to specify "Texture", otherwise default texture will be used.
+    #An additional material type was added. "RANDOM" will select a random material when server starts. IT WON'T DISPLAY A RANDOM MATERIAL EVERY TIME YOU OPEN THE GUI.
+    #Random material will be selected JUST ON RESTART/RELOAD.
+    Material: CUSTOM_HEAD
+    #This is only available in 1.14+
+    #This option allows you to use a CUSTOM textures for this item (using a texture pack)
+    #Leave it as 0 if you don't plan to use it or don't know how. THIS WILL NOT WORK IF MATERIAL IS CUSTOM_HEAD
+    Custom-mode-data: 0
+    Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMyNmU2MGQwZTUwNmJkM2NjYjFhNTk1YWQ5ZWMwZjJiYjc1M2RmYzA2ZWY3M2YzYTNiZTY4MzRiYjBhY2Y5NyJ9fX0="
+    Tag: "&7[NEW]"
+    Displayname: "&7&l{COLOR}Starter Tag"
+    #Permission required for this tag. Set to "none" to now require permission.
+    Permission: "none"
+    Lore:
+      Locked:
+      - "&7Free tag for all starters."
+      - "&7Preview: &f{TAG}"
+      - ""
+      - "&cUnlock automatically."
+      Unlocked:
+      - "&7Free tag for all starters."
+      - "&7Preview: &f[NEW]"
+      - ""
+      - "&eClick to select."
+      Selected:
+      - "&7Free tag for all starters."
+      - "&7Preview: &f[NEW]"
+      - ""
+      - "&aSelected."
+    No-permission-message: "&cYou don't have permission to use this tag!"
+```
+The necessary files will be created automatically.
