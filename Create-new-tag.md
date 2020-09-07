@@ -1,6 +1,6 @@
 ## How to create new tags?
 To create new rewards simply follow the following format:\
-```java
+```yaml
 Tags:
   #Tag identifier. This MUST BE UNIQUE for the same tag.
   #You can setup your tags in one server and then copy tags.yml
