@@ -19,7 +19,7 @@ Tags:
     Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMyNmU2MGQwZTUwNmJkM2NjYjFhNTk1YWQ5ZWMwZjJiYjc1M2RmYzA2ZWY3M2YzYTNiZTY4MzRiYjBhY2Y5NyJ9fX0="
     Tag: "&7[NEW]"
     Displayname: "&7&l{COLOR}Starter Tag"
-    #Permission required for this tag. Set to "none" to now require permission.
+    #Permission required for this tag. Set to "none" to not require permission.
     #If permission is "none" no permission will be required to buy.
     Permission: "none"
     #If permission is "none" and price is 0 too, tag will be free.
