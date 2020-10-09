@@ -20,7 +20,10 @@ Tags:
     Tag: "&7[NEW]"
     Displayname: "&7&l{COLOR}Starter Tag"
     #Permission required for this tag. Set to "none" to now require permission.
+    #If permission is "none" no permission will be required to buy.
     Permission: "none"
+    #If permission is "none" and price is 0 too, tag will be free.
+    Price: 100000
     Lore:
       Locked:
       - "&7Free tag for all starters."
@@ -38,5 +41,6 @@ Tags:
       - ""
       - "&aSelected."
     No-permission-message: "&cYou don't have permission to use this tag!"
+    Not-enough-money-message: "&cYou don't have enough money to purchase this tag!"
 ```
 The necessary files will be created automatically.
