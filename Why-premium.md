@@ -9,4 +9,6 @@ This premium version has some additional features that were highly requested but
 
 If you want to support my work, if you enjoyed my plugins, please consider supporting me by purchasing **[AlonsoTags Pro](https://www.spigotmc.org/resources/83664/)** or donating through **[paypal](http://paypal.me/AlonsoAliaga)**.
 
+🔰 To be fair with buyers, only verified members in my discord can receive support for premium plugins. Do not insist.
+
 **Atte.** AlonsoAliaga
