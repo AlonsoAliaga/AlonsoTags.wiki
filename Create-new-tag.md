@@ -20,22 +20,23 @@ Tags:
     Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMyNmU2MGQwZTUwNmJkM2NjYjFhNTk1YWQ5ZWMwZjJiYjc1M2RmYzA2ZWY3M2YzYTNiZTY4MzRiYjBhY2Y5NyJ9fX0="
     #Should the tag be dyeable? DEFAULT or not specified it will be considered as false.
     #If true, color gui will be opened if tag is selected.
-    Dyeable: true
+    Dyeable: true #PREMIUM ONLY. Default false.
     #Default color for the tag. Remember that this will be the default color and all players with access
     #to the tag will have access to it.
-    Default-color: "&6"
+    Default-color: "&6" #PREMIUM ONLY. Default "".
     #Tag that will be displayed. Don't use spaces before or after the tag. You can use spaces IN the tag.
     #Example: Don't do this: "   &6[MY TAG]   ", just do "&6[MY TAG]"
     #REMEMBER: If you set Dyeable to true, you MUST include {COLOR} string in Tag to
-    Tag: "{COLOR}[NEW]"
+    Tag: "{COLOR}[NEW]" #PREMIUM ONLY supports {COLOR}. If free version color must be defined.
     #Recommended to add "{COLOR}" before the text. This will be replaced with color red to show player doesn't have access to the tag.
     #This placeholder WONT BE replaced with tag color. Only with RED or empty if tag is locked or not for the player.
-    Displayname: "&7&l{COLOR}Starter Tag"
+    Displayname: "&6{COLOR}Starter Tag"
     #Permission required for this tag. Set to "none" to not require permission.
     #If permission is "none" no permission will be required to buy.
     Permission: "none"
     #Price for the tag if it will be purchasable.
     #If permission is "none" and price is 0 too, tag will be free.
+    #If you add a price, you probably will need to add a line in lore with placeholder {PRICE}
     Price: 100000
     Lore:
       Locked:
@@ -43,7 +44,9 @@ Tags:
       - "&7Preview: &f{TAG}"
       - "{DYEABLE}"
       - ""
-      - "&cUnlock automatically."
+      - "&cPrice: &a${PRICE}"
+      - " "
+      - "&eClick to purchase."
       Unlocked:
       - "&7Free tag for all starters."
       - "&7Preview: &f[NEW]"
