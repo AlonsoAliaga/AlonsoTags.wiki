@@ -1,6 +1,6 @@
 + [Home](https://github.com/AlonsoAliaga/AlonsoTags/wiki)
-+ [Resource](https://www.spigotmc.org/resources/83664/)
-+ [Pro version](https://www.spigotmc.org/resources/83664/)
++ [Resource (Free)](https://www.spigotmc.org/resources/83664/)
++ [Pro version (Premium)](https://www.spigotmc.org/resources/83664/)
 + [Why premium?](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Why-premium?)
 ## Getting started
 + [Commands](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Commands)
