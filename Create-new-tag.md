@@ -1,5 +1,5 @@
-## How to create new tags?
-To create new rewards simply follow the following format:\
+# How to create new tags?
+To create new rewards simply follow the following format:
 ```yaml
 Tags:
   #Tag identifier. This MUST BE UNIQUE for the same tag.
@@ -16,28 +16,44 @@ Tags:
     #This option allows you to use a CUSTOM textures for this item (using a texture pack)
     #Leave it as 0 if you don't plan to use it or don't know how. THIS WILL NOT WORK IF MATERIAL IS CUSTOM_HEAD
     Custom-mode-data: 0
+    #Texture MUST be specified if material is CUSTOM_HEAD otherwise our default texture will be used.
     Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMyNmU2MGQwZTUwNmJkM2NjYjFhNTk1YWQ5ZWMwZjJiYjc1M2RmYzA2ZWY3M2YzYTNiZTY4MzRiYjBhY2Y5NyJ9fX0="
-    Tag: "&7[NEW]"
+    #Should the tag be dyeable? DEFAULT or not specified it will be considered as false.
+    #If true, color gui will be opened if tag is selected.
+    Dyeable: true
+    #Default color for the tag. Remember that this will be the default color and all players with access
+    #to the tag will have access to it.
+    Default-color: "&6"
+    #Tag that will be displayed. Don't use spaces before or after the tag. You can use spaces IN the tag.
+    #Example: Don't do this: "   &6[MY TAG]   ", just do "&6[MY TAG]"
+    #REMEMBER: If you set Dyeable to true, you MUST include {COLOR} string in Tag to
+    Tag: "{COLOR}[NEW]"
+    #Recommended to add "{COLOR}" before the text. This will be replaced with color red to show player doesn't have access to the tag.
+    #This placeholder WONT BE replaced with tag color. Only with RED or empty if tag is locked or not for the player.
     Displayname: "&7&l{COLOR}Starter Tag"
     #Permission required for this tag. Set to "none" to not require permission.
     #If permission is "none" no permission will be required to buy.
     Permission: "none"
+    #Price for the tag if it will be purchasable.
     #If permission is "none" and price is 0 too, tag will be free.
     Price: 100000
     Lore:
       Locked:
       - "&7Free tag for all starters."
       - "&7Preview: &f{TAG}"
+      - "{DYEABLE}"
       - ""
       - "&cUnlock automatically."
       Unlocked:
       - "&7Free tag for all starters."
       - "&7Preview: &f[NEW]"
+      - "{DYEABLE}"
       - ""
       - "&eClick to select."
       Selected:
       - "&7Free tag for all starters."
       - "&7Preview: &f[NEW]"
+      - "{DYEABLE}"
       - ""
       - "&aSelected."
     No-permission-message: "&cYou don't have permission to use this tag!"
