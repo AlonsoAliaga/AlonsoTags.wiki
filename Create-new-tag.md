@@ -42,21 +42,23 @@ Tags:
       Locked:
       - "&7Free tag for all starters."
       - "&7Preview: &f{TAG}"
-      - "{DYEABLE}"
+      - "{DYEABLE}" #PREMIUM ONLY
       - ""
       - "&cPrice: &a${PRICE}"
       - " "
+      - "{RIGHT-CLICK-TO-PREVIEW-MESSAGE}" #PREMIUM ONLY
       - "&eClick to purchase."
       Unlocked:
       - "&7Free tag for all starters."
       - "&7Preview: &f[NEW]"
-      - "{DYEABLE}"
+      - "{DYEABLE}" #PREMIUM ONLY
       - ""
+      - "{RIGHT-CLICK-TO-PREVIEW-MESSAGE}" #PREMIUM ONLY
       - "&eClick to select."
       Selected:
       - "&7Free tag for all starters."
       - "&7Preview: &f[NEW]"
-      - "{DYEABLE}"
+      - "{DYEABLE}" #PREMIUM ONLY
       - ""
       - "&aSelected."
     No-permission-message: "&cYou don't have permission to use this tag!"
