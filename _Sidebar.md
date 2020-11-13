@@ -10,6 +10,7 @@
 + [Convert to dyeable tag](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Convert-to-dyeable-tag)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/83664/)
++ [Premium features list](https://www.spigotmc.org/resources/83664/)
 ## Plugin stats
 + [bStats](https://bstats.org/plugin/bukkit/AlonsoTags/8781)
 + [bStats Pro](https://bstats.org/plugin/bukkit/AlonsoTagsPro/9371)
