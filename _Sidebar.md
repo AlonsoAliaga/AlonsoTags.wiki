@@ -6,6 +6,8 @@
 + [Commands](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Commands)
 + [Placeholders](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Placeholders)
 + [Create new tag](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Create-new-tag)
++ [Create new color](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Create-new-color)
++ [Convert to dyeable tag](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Convert-to-dyeable-tag)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/83664/)
 ## Plugin stats
