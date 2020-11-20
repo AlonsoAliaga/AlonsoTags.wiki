@@ -11,6 +11,7 @@ Tags:
     #If "CUSTOM_HEAD" is necessary to specify "Texture", otherwise default texture will be used.
     #An additional material type was added. "RANDOM" will select a random material when server starts. IT WON'T DISPLAY A RANDOM MATERIAL EVERY TIME YOU OPEN THE GUI.
     #Random material will be selected JUST ON RESTART/RELOAD.
+    #DURABILITY IS AVAILABLE ONLY IN PREMIUM VERSION!
     Material: CUSTOM_HEAD
     #This is only available in 1.14+
     #This option allows you to use a CUSTOM textures for this item (using a texture pack)
