@@ -23,7 +23,7 @@ Tags:
     #It means you MUST use materials like: WHITE_BANNER, RED_BANNER, PINK_BANNER, etc..
     #To make it even easier for you to create banners you can use this website: https://minecraft.tools/en/banner.php
     #How to get this? Go to the page above and create one banner or get one from gallery.
-    #If you create a banner click on "Craft this shield". You'll see now give commands for 1.13+ and legacy version.
+    #If you create a banner click on "Craft this banner". You'll see now give commands for 1.13+ and legacy version.
     #PICK THE ONE FOR YOUR VERSION! If you use 1.8 - 1.12 then pick "/give command syntax (1.8 to 1.12):" otherwise use "/give command syntax (1.13+):" command.
     #IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT!
     #You must copy ONLY what it inside braces { }.
