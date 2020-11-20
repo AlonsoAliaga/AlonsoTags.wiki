@@ -18,6 +18,20 @@ Tags:
     Custom-mode-data: 0
     #Texture MUST be specified if material is CUSTOM_HEAD otherwise our default texture will be used.
     Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMyNmU2MGQwZTUwNmJkM2NjYjFhNTk1YWQ5ZWMwZjJiYjc1M2RmYzA2ZWY3M2YzYTNiZTY4MzRiYjBhY2Y5NyJ9fX0="
+    #Pattern is only necessary if material is a valid banner material.
+    #For compatibility and to make it easy for owners to make banners you MUST use banner materials from 1.13+
+    #It means you MUST use materials like: WHITE_BANNER, RED_BANNER, PINK_BANNER, etc..
+    #To make it even easier for you to create banners you can use this website: https://minecraft.tools/en/banner.php
+    #How to get this? Go to the page above and create one banner or get one from gallery.
+    #If you create a banner click on "Craft this shield". You'll see now give commands for 1.13+ and legacy version.
+    #PICK THE ONE FOR YOUR VERSION! If you use 1.8 - 1.12 then pick "/give command syntax (1.8 to 1.12):" otherwise use "/give command syntax (1.13+):" command.
+    #IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT! IMPORTANT!
+    #You must copy ONLY what it inside braces { }.
+    #Example: /give @p minecraft:banner 1 0 {BlockEntityTag:{Patterns:[{Color:15,Pattern:"mc"}]}}  => You only use '{BlockEntityTag:{Patterns:[{Color:15,Pattern:"mc"}]}}'
+    #Example: /give @p minecraft:black_banner{BlockEntityTag:{Patterns:[{Color:0,Pattern:"mc"}]}}        => You only use '{BlockEntityTag:{Patterns:[{Color:0,Pattern:"mc"}]}}'
+    #REMEMBER, ONLY WHATS INSIDE BRACES! { }
+    #If string contains " you must escape them by adding a backslash before as in the example below. DO NOT ESCAPE FIRST AND LAST ONE.
+    Pattern: "{BlockEntityTag:{Patterns:[{Color:11,Pattern:\"flo\"},{Color:15,Pattern:\"mr\"},{Color:15,Pattern:\"cbo\"},{Color:1,Pattern:\"mc\"},{Color:15,Pattern:\"tt\"}]}}"
     #Should the tag be dyeable? DEFAULT or not specified it will be considered as false.
     #If true, color gui will be opened if tag is selected.
     Dyeable: true #PREMIUM ONLY. Default false.
