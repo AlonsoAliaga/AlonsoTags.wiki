@@ -8,6 +8,7 @@
 + [Create new tag](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Create-new-tag)
 + [Create new color](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Create-new-color)
 + [Convert to dyeable tag](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Convert-to-dyeable-tag)
++ [Command modifiers](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Command-modifiers)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/83664/)
 + [Premium features list](https://www.spigotmc.org/resources/85788/)
