@@ -16,7 +16,7 @@ Tags:
     #This is only available in 1.14+
     #This option allows you to use a CUSTOM textures for this item (using a texture pack)
     #Leave it as 0 if you don't plan to use it or don't know how. THIS WILL NOT WORK IF MATERIAL IS CUSTOM_HEAD
-    Custom-mode-data: 0
+    Custom-model-data: 0
     #Texture MUST be specified if material is CUSTOM_HEAD otherwise our default texture will be used.
     Texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMyNmU2MGQwZTUwNmJkM2NjYjFhNTk1YWQ5ZWMwZjJiYjc1M2RmYzA2ZWY3M2YzYTNiZTY4MzRiYjBhY2Y5NyJ9fX0="
     #Pattern is only necessary if material is a valid banner material.
