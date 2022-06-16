@@ -17,3 +17,11 @@ There is only one command: **/alonsotags**\
 ### /alonsotags open \<player>
 **Description:** Open tags gui for player\
 **Permission:** alonsotags.admin
+
+### /alonsotags set \<player> \<tag-identifier/null> \<color> \<addpurchasedtag=true/false> \<free=true/false> (🔰 PREMIUM ONLY)
+**Description:** Set tags for player. If tag is dyeable color-identifier is used, otherwise it's ignored.\
+💠 Option *addpurchasedtag=true* means tag will be added to player purchased list (if purchasable).\
+💠 Option *addpurchasedtag=false* means tag will NOT be added to player purchased list (even if purchasable).\
+💠 Option *free=true* means tag price will NOT be taken from player balance (even if purchasable).\
+💠 Option *free=false* means tag price will be taken from player balance (if purchasable).\
+**Permission:** alonsotags.admin
