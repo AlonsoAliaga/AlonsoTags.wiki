@@ -18,7 +18,7 @@ There is only one command: **/alonsotags**\
 **Description:** Open tags gui for player\
 **Permission:** alonsotags.admin
 
-### /alonsotags set \<player> \<tag-identifier/null> \<color> \<addpurchasedtag=true/false> \<free=true/false> (🔰 PREMIUM ONLY)
+### /alonsotags set \<player> \<tag-identifier/null> \<color-identifier> \<addpurchasedtag=true/false> \<free=true/false> (🔰 PREMIUM ONLY)
 **Description:** Set tags for player. If tag is dyeable color-identifier is used, otherwise it's ignored.\
 💠 Option *addpurchasedtag=true* means tag will be added to player purchased list (if purchasable).\
 💠 Option *addpurchasedtag=false* means tag will NOT be added to player purchased list (even if purchasable).\
