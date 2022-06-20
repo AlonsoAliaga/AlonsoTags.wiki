@@ -2,7 +2,7 @@
 You'll find information about items that allows you to run commands on click.\
 PlaceholderAPI is available in all of them except the ones related to SOUNDS.\
 \
-💠 AlonsoTags's configuration for "Close" and "Close-colors" (in Pro version) items allows certain placeholders:
+💠 AlonsoTags's configuration for "Close" and in Pro Version for "Close-colors" items, "Purchase-commands", "Select-commands.Pre" and "Select-commands.Post" tags options allows certain placeholders:
 ### {PLAYER}
 - Replaced with player name
 ### {UUID}
