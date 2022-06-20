@@ -2,7 +2,7 @@
 You'll find information about items that allows you to run commands on click.\
 PlaceholderAPI is available in all of them except the ones related to SOUNDS.\
 \
-AlonsoTags's configuration for "Close" and "Close-colors" (in Pro version) items allows certain placeholders:
+💠 AlonsoTags's configuration for "Close" and "Close-colors" (in Pro version) items allows certain placeholders:
 ### {PLAYER}
 - Replaced with player name
 ### {UUID}
@@ -17,6 +17,15 @@ AlonsoTags's configuration for "Close" and "Close-colors" (in Pro version) items
 - Replaced with player location (Y axis, double)
 ### {Z}
 - Replaced with player location (Z axis, double)
+
+💎 (Since 2.1-BETA-PRO ✔️)\
+💠 AlonsoTagsPro's configuration for "Purchase-commands", "Select-commands.Pre" and "Select-commands.Post" tags allows certain placeholders:
+### {TAG_IDENTIFIER}
+- Replaced with tag identifier being selected or purchased
+### {TAG_NAME}
+- Replaced with tag name being selected or purchased
+### {FINAL_TAG} (Not recommended to use, it doesn't parse placeholders from PAPI)
+- Replaced with tag being selected or purchased as final (how it will look like)
 
 It also allows you to use different modifiers for performing the commands:\
 The modifier goes at the beginning of the command like:
@@ -49,4 +58,4 @@ Not recommended to use slash, use [PLAYER] instead.
 - Send sound to all players in player's world. Format: `[SOUND]THE_SOUND,volume,pitch`\
 **Example:** `[SOUND]LEVEL_UP,1,1`
 
-## ⚠️ To disable the command set it to "none"
+## ⚠️ To disable the command set it to "none" (Only applies for "Close" and "Close-colors" [in Pro version])
