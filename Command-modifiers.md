@@ -18,7 +18,7 @@ PlaceholderAPI is available in all of them except the ones related to SOUNDS.\
 ### {Z}
 - Replaced with player location (Z axis, double)
 
-💎 (Since 2.1-BETA-PRO ✔️)\
+# More commands placeholders 💎 (Since 2.1-BETA[-PRO] ✔️)
 💠 AlonsoTagsPro's configuration for "Purchase-commands", "Select-commands.Pre" and "Select-commands.Post" tags allows certain placeholders:
 ### {TAG_IDENTIFIER}
 - Replaced with tag identifier being selected or purchased
