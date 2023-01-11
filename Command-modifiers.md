@@ -53,13 +53,25 @@ Not recommended to use slash, use [PLAYER] instead.
 You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
 **Example:** `[SOUND]LEVEL_UP,1,1`
 ### [SOUND_BROADCAST]
-- Send sound to all online players. Format: `[SOUND]THE_SOUND,volume,pitch`\
+- Send sound to all online players. Format: `[SOUND_BROADCAST]THE_SOUND,volume,pitch`\
 You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
-**Example:** `[SOUND]LEVEL_UP,1,1`
-### [SOUND_WORLD_BROADCAST]
-- Send sound to all players in player's world. Format: `[SOUND]THE_SOUND,volume,pitch`\
+**Example:** `[SOUND_BROADCAST]LEVEL_UP,1,1`
+### [SOUND_WORLD_BROADCAST] (Since 2.1-BETA[-PRO] ✔️)
+- Send sound to all players in player's world. Format: `[SOUND_WORLD_BROADCAST]THE_SOUND,volume,pitch`\
 You can find all available sounds [in this site](https://alonsoaliaga.com/sounds).\
-**Example:** `[SOUND]LEVEL_UP,1,1`
+**Example:** `[SOUND_WORLD_BROADCAST]LEVEL_UP,1,1`
+### [CUSTOM_SOUND]
+- Send custom sound to the player. Format: `[CUSTOM_SOUND]THE_SOUND,volume,pitch,CATEGORY`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds). Category is optional and depends on your sound.\
+**Example:** `[CUSTOM_SOUND]custom.sound.name,1,1,MASTER`
+### [CUSTOM_SOUND_BROADCAST] (Since 2.1-BETA[-PRO] ✔️)
+- Send custom sound to all online players. Format: `[CUSTOM_SOUND_BROADCAST]THE_SOUND,volume,pitch,CATEGORY`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds). Category is optional and depends on your sound.\
+**Example:** `[CUSTOM_SOUND_BROADCAST]custom.sound.name,1,1,MASTER`
+### [CUSTOM_SOUND_WORLD_BROADCAST] (Since 2.1-BETA[-PRO] ✔️)
+- Send custom sound to all players in player's world. Format: `[CUSTOM_SOUND_WORLD_BROADCAST]THE_SOUND,volume,pitch,CATEGORY`\
+You can find all available sounds [in this site](https://alonsoaliaga.com/sounds). Category is optional and depends on your sound.\
+**Example:** `[CUSTOM_SOUND_WORLD_BROADCAST]custom.sound.name,1,1,MASTER`
 ### [TITLE] (Since 2.1-BETA[-PRO] ✔️)
 - Send a title/subtitle to the player. Format: `[TITLE]title<SEPARATOR>subtitle`\
 **Example:** `[TITLE]&cThis is the title!<SEPARATOR><SEPARATOR>&6This is the subtitle!`
