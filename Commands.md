@@ -26,3 +26,5 @@ Use 'null' as tag-identifier to clear player tag.\
 💠 Option *free=true* means tag price will NOT be taken from player balance (even if purchasable).\
 💠 Option *free=false* means tag price will be taken from player balance (if purchasable).\
 **Permission:** alonsotags.admin
+
+### ⚠️ Some features might be available in future updates. No ETA can be given, read carefully.
