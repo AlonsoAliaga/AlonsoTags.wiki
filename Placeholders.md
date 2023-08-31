@@ -21,16 +21,16 @@ Returns current player tag identifier with identifier format specified in config
 ### %alonsotags_tag_scoreboard%
 Returns current player tag with scoreboard format specified in config.yml\
 **Example:** "[REKT]"
-### %alonsotags_recognition_title% (🔰 PREMIUM ONLY - Added in 2.1-BETA)
+### %alonsotags_recognition_title% (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
 Returns current player recognition title with default format specified in config.yml\
 **Example:** "💀 Monster Hunter 💀"
-### %alonsotags_recognition_title_chat% (🔰 PREMIUM ONLY - Added in 2.1-BETA)
+### %alonsotags_recognition_title_chat% (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
 Returns current player recognition title with chat format specified in config.yml\
 **Example:** "💀 Monster Hunter 💀" or "No title"
-### %alonsotags_recognition_title_name_tag% (🔰 PREMIUM ONLY - Added in 2.1-BETA)
+### %alonsotags_recognition_title_name_tag% (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
 Returns current player recognition title with name tag format specified in config.yml\
 **Example:** "💀 Monster Hunter 💀" or empty line (by default)
-### %alonsotags_recognition_title_scoreboard % (🔰 PREMIUM ONLY - Added in 2.1-BETA)
+### %alonsotags_recognition_title_scoreboard % (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
 Returns current player recognition title with scoreboard format specified in config.yml\
 **Example:** "💀 Monster Hunter 💀" or "No title"
 ### %alonsotags_restoreall_PLACEHOLDER WITHOUT PERCENTAGE% (🔰 Added in 2.1-BETA)
