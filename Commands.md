@@ -18,7 +18,7 @@ There is only one command: **/alonsotags**\
 **Description:** Open tags gui for player\
 **Permission:** alonsotags.admin
 
-###/alonsotags reload
+### /alonsotags reload
 **Description:** Reloads messages and some checks (Restart recommended)\
 **Permission:** alonsotags.admin
 
