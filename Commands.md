@@ -18,6 +18,10 @@ There is only one command: **/alonsotags**\
 **Description:** Open tags gui for player\
 **Permission:** alonsotags.admin
 
+###/alonsotags reload
+**Description:** Reloads messages and some checks (Restart recommended)\
+**Permission:** alonsotags.admin
+
 ### /alonsotags set \<player> \<tag-identifier/null> \<color-identifier> \<addpurchasedtag=true/false> \<free=true/false> (🔰 PREMIUM ONLY - Since 2.1-BETA-PRO ✔️)
 **Description:** Set tag for player. If tag is dyeable color-identifier is used, otherwise it's ignored.\
 Use 'null' as tag-identifier to clear player tag.\
