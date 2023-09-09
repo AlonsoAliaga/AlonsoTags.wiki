@@ -6,6 +6,12 @@ Returns plugin developer.\
 ### %alonsotags_version%
 Returns plugin version.\
 **Example:** 0.1-BETA
+### %alonsotags_tag_of_IDENTIFIER% (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
+Returns the tag from the specified tag IDENTIFIER.\
+**Example:** "%alonsotags_tag_of_rekt-tag%" => "[REKT]"
+### %alonsotags_recognition_title_of_IDENTIFIER% (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
+Returns the recognition title from the specified tag IDENTIFIER.\
+**Example:** "%alonsotags_recognition_title_of_rekt-tag%" => "💀 Serial Killer 💀"
 ### %alonsotags_tag%
 Returns current player tag. (Do not use)\
 **Example:** "[REKT]"
