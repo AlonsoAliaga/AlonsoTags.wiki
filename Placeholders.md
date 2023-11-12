@@ -27,6 +27,9 @@ Returns current player tag identifier with identifier format specified in config
 ### %alonsotags_tag_scoreboard%
 Returns current player tag with scoreboard format specified in config.yml\
 **Example:** "[REKT]"
+### %alonsotags_tag_description% (🔰 Added in 2.1.3-BETA[-PRO])
+Returns current player tag description from tags.yml in "Description" section.\
+**Example:** "§7This is a tag description!"
 ### %alonsotags_recognition_title% (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
 Returns current player recognition title with default format specified in config.yml\
 **Example:** "💀 Monster Hunter 💀"
