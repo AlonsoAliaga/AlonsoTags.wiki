@@ -42,6 +42,8 @@ Returns current player recognition title with name tag format specified in confi
 ### %alonsotags_recognition_title_scoreboard % (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
 Returns current player recognition title with scoreboard format specified in config.yml\
 **Example:** "💀 Monster Hunter 💀" or "No title"
+### %alonsotags_has_unlocked_tag-identifier% (🔰 Added in 2.2.1-BETA[-PRO])
+Returns if player has a tag unlocked. (Permission or purchased)\
 ### %alonsotags_restoreall_PLACEHOLDER WITHOUT PERCENTAGE% (🔰 Added in 2.1-BETA)
 + Returns the original string before colors were parsed. HEX colors are included.\
 **Example:** %alonsotags_restoreall_vault_prefix% returns `§x§a§b§c§d§e§f§lModerator` then it will convert it to `&#abcdef&lModerator`\
