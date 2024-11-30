@@ -12,6 +12,15 @@ Returns the tag from the specified tag IDENTIFIER.\
 ### %alonsotags_recognition_title_of_IDENTIFIER% (🔰 PREMIUM ONLY - Added in 2.1-BETA-PRO)
 Returns the recognition title from the specified tag IDENTIFIER.\
 **Example:** "%alonsotags_recognition_title_of_rekt-tag%" => "💀 Serial Killer 💀"
+### %alonsotags_total_tags% (🔰 Added in 2.3-BETA[-PRO])
+Returns the current amount of tags in the server.\
+**Example:** "250"
+### %alonsotags_unlocked_tags% (🔰 Added in 2.3-BETA[-PRO])
+Returns the current amount of unlocked tags by the player.\
+**Example:** "130"
+### %alonsotags_total_tags% (🔰 Added in 2.3-BETA[-PRO])
+Returns the current amount of locked tags the player has.\
+**Example:** "120"
 ### %alonsotags_tag%
 Returns current player tag. (Do not use)\
 **Example:** "[REKT]"
