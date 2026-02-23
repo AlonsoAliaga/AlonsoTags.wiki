@@ -103,9 +103,9 @@ If none selected or empty, returns an empty string.\
 ### %alonsotags_custom_field_tab_field-identifier%
 Returns the custom field associated to the provided field identifier for the selected tag of the player with the tab format.\
 If none selected or empty, returns an empty string.\
-**Example:** %alonsotags_custom_field_tab_prefix% returns `[H]` or ` ` (empty)
+**Example:** %alonsotags_custom_field_tab_prefix% returns `[Hero]` or ` ` (empty)
 
 ### %alonsotags_custom_field_score_field-identifier%
 Returns the custom field associated to the provided field identifier for the selected tag of the player with the score format.\
 If none selected or empty, returns an empty string.\
-**Example:** %alonsotags_custom_field_score_prefix% returns `[H]` or ` ` (empty)
+**Example:** %alonsotags_custom_field_score_prefix% returns `[Hero]` or ` ` (empty)
