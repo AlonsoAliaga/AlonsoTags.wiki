@@ -22,6 +22,7 @@ You can add as many as you want or remove the ones you don't use.\
 `suffix` ✅\
 `left-icon` ✅\
 `right-icon` ✅\
+`tag-icon` ✅\
 **Examples of NOT allowed fields:**\
 `-icon` ❌ _(Cannot start with dash)_\
 `icon-` ❌ _(Cannot end with dash)_\
@@ -30,7 +31,7 @@ You can add as many as you want or remove the ones you don't use.\
 
 > [!WARNING]
 > To be able to use a specific custom field, it must be registered in config.yml file.\
-> After modifying, run `/alonsotags reload` to load them.
+> After modifying everything you need, run `/alonsotags reload` to load them.
 
 ## How to start using custom fields? ✏️
 This is an example of how a tag configuration currently looks like.
@@ -90,15 +91,25 @@ Tags:
       Pre: []
       Post: []
 ```
+For this example we will use the field `tag-icon`.
+
+We proceed to register it in config.yml file.
+```yaml
+Options:
+  Premium:
+    Custom-fields:
+    - "tag-icon" #We add this line.
+    - "prefix" #These are already registered, you can remove them if you don't need them.
+    - "suffix"
+    - "extra"
+```
 
 To use custom fields, we need to add an additional section.\
-For this example we will use the field `prefix` (already registered in `config.yml` file)
-
 ```yaml
     #This section is under development and will might not work correctly.
     #Use it under your own risk. Report issues on https://alonsoaliaga.com/discord
     Custom-fields:
-      prefix: #This is the identifier registered in config.yml file
+      tag-icon: #This is the identifier registered in config.yml file
         Value: "[❤️]" #Value to be displayed when using this field
         Parse: false #Should plugin parse this text using PlaceholderAPI?
         Formats: #These are the formats available: Chat, Tab and Score.
@@ -109,4 +120,19 @@ For this example we will use the field `prefix` (already registered in `config.y
 The formats are an easy way to use a specific spacing for each display site.
 
 ## Using these custom fields ⚔️
-123
+Now that you have your custom field registered in config.yml\
+and you added the custom field to the tag you want, it's time to use them!
+
+To use them you can simply use **[placeholders from this list](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Placeholders#custom-fields-placeholders---premium-only---added-in-231-beta-pro)**.
+
+> [!IMPORTANT]
+> Remember that each format has its own placeholder.
+> 
+> In this example we are using `tag-icon` field.\
+> If you plan to use the **Chat format** you use: `%alonsotags_custom_field_chat_tag-icon%`\
+> If you plan to use the **Tab format** you use: `%alonsotags_custom_field_tab_tag-icon%`\
+> If you plan to use the **Score format** you use: `%alonsotags_custom_field_score_tag-icon%`
+
+## What happen if I didn't set custom fields for all my tags? 😥
+Don't worry! By default the placeholders will display the pre defined value. _(Empty by default)_\
+You can take your time to update all your tags. **(only if you want)** 🫡
