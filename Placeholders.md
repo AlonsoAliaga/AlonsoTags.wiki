@@ -83,6 +83,10 @@ Returns the amount of locked tags for the player.\
 + Modifies placeholders output that return hex colors in &#rrggbb format if you need it.\
 **Example:** %alonsotags_removeampersandhex_vault_prefix% returns `&#abcdefModerator` then it will convert it to `#abcdefModerator`\
 ⚠️ This is extremely useful if a placeholder you have make weird things with colors.
+### %alonsotags_colorize_PLACEHOLDER WITHOUT PERCENTAGE% (🔰 Added in 2.3.1-BETA)
++ Parses the placeholder and parses the colors.\
+**Example:** %aalonsotags_colorize_vault_prefix% returns `&#abcdef&lModerator` then it will convert it to `§x§a§b§c§d§e§f§lModerator`\
+⚠️ This is extremely useful if a placeholder you have doesn't parse colors.
 ## Custom fields placeholders 🤯 (🔰 PREMIUM ONLY - Added in 2.3.1-BETA-PRO)
 Introduced in 2.3.1-BETA-PRO, AlonsoTagsPro allows the server owners the possibility to add\
 additional fields to be displayed when a player selects specific tags.
@@ -91,7 +95,7 @@ These fields are selected by the owner at the moment of editing/creating tags.
 
 > [!IMPORTANT]
 > You must modify the custom fields available before using them.\
-> [🖱️ **Click here for more information about how to create them.**](https://github.com/AlonsoAliaga/AlonsoTags/wiki/About-custom-fields)
+> 🖱️ [**Click here for more information about how to create them.**](https://github.com/AlonsoAliaga/AlonsoTags/wiki/About-custom-fields)
 
 For this examples. We will use the field `prefix`.
 
