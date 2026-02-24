@@ -10,6 +10,7 @@
 + [Convert to dyeable tag](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Convert-to-dyeable-tag)
 + [Command modifiers](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Command-modifiers)
 + [Convert from other tags plugins](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Convert-from-other-tags-plugins)
++ [About custom fields](https://github.com/AlonsoAliaga/AlonsoTags/wiki/About-custom-fields)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/83664/)
 + [Premium features list](https://www.spigotmc.org/resources/85788/)
