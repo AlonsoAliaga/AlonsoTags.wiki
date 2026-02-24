@@ -1,5 +1,5 @@
 ## What are custom fields? 🤯
-Custom fields is a new feature introduced in 2.3.1-BETA-PRO for the [Premium version](https://alonsoaliaga.com/AlonsoTagsPro) of AlonsoTags.
+Custom fields is a new feature introduced in 2.4-BETA-PRO for the [Premium version](https://alonsoaliaga.com/AlonsoTagsPro) of AlonsoTags.
 
 > [!IMPORTANT]
 > Premium version is **required** to use custom fields feature.\
