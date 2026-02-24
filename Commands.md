@@ -31,4 +31,12 @@ Use 'null' as tag-identifier to clear player tag.\
 💠 Option *free=false* means tag price will be taken from player balance (if purchasable).\
 **Permission:** alonsotags.admin
 
+### /alonsotags customtag "tag" "recognition title" (🔰 PREMIUM ONLY - Since 2.2-BETA-PRO ✔️)
+**Description:** Selects the tag and recognition title as player.\
+**Permission:** alonsotags.custom-tag
+
+### /alonsotags setcustomtag <player> "tag" "recognition title" (🔰 PREMIUM ONLY - Since 2.2-BETA-PRO ✔️)
+**Description:** Sets the tag and recognition title for a player.\
+**Permission:** alonsotags.admin
+
 ### ⚠️ Some features might be available in future updates. No ETA can be given, read carefully.
