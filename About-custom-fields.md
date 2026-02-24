@@ -123,7 +123,7 @@ The formats are an easy way to use a specific spacing for each display site.
 Now that you have your custom field registered in config.yml\
 and you added the custom field to the tag you want, it's time to use them!
 
-To use them you can simply use **[placeholders from this list](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Placeholders#custom-fields-placeholders---premium-only---added-in-231-beta-pro)**.
+To use them you can simply use **[placeholders from this list](https://github.com/AlonsoAliaga/AlonsoTags/wiki/Placeholders#custom-fields-placeholders---premium-only---added-in-24-beta-pro)**.
 
 > [!IMPORTANT]
 > Remember that each format has its own placeholder.
