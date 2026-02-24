@@ -1,11 +1,11 @@
-## Commands for [Freeversion](https://alonsoaliaga.com/AlonsoTags) 🔖
+## Commands and permissions 🤔
 There is only one command: **/alonsotags**\
 \
 **Aliases available are:**\
 /atags\
 /tags
 
-## Sub commands
+## Sub commands for [Freeversion](https://alonsoaliaga.com/AlonsoTags) 🔖
 ### /alonsotags
 **Description:** Open tags gui\
 **Permission:** none
@@ -22,7 +22,7 @@ There is only one command: **/alonsotags**\
 **Description:** Reloads messages and some checks (Restart recommended)\
 **Permission:** alonsotags.admin
 
-## Commands for [Premium version](https://alonsoaliaga.com/AlonsoTagsPro) 🔰
+## Sub commands for [Premium version](https://alonsoaliaga.com/AlonsoTagsPro) 🔰
 ### /alonsotags set \<player> \<tag-identifier/null> \<color-identifier> \<addpurchasedtag=true/false> \<free=true/false> (🔰 PREMIUM ONLY - Since 2.1-BETA-PRO ✔️)
 **Description:** Set tag for player. If tag is dyeable color-identifier is used, otherwise it's ignored.\
 Use 'null' as tag-identifier to clear player tag.\
