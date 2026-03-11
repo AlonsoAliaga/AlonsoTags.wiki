@@ -1,4 +1,24 @@
 # How to create new tags?
+
+> [!IMPORTANT]
+> A new feature called Custom fields was added in Pro version.\
+> For more information read [How to create custom fields](https://github.com/AlonsoAliaga/AlonsoTags/wiki/About-custom-fields)!
+
+> [!NOTE]
+> For premium version, since `🔰 2.3.1-BETA-PRO`, there is a new\
+> way to set the tag icon as banner with custom patterns.\
+> New format:
+> ```
+> Material: "WHITE_BANNER"
+> Pattern: "PATTERN_TYPE,COLOR;PATTERN_TYPE,COLOR;PATTERN_TYPE,COLOR"
+> ```
+> Find available patterns types:\
+> 💠 [Minecraft 1.8.8](https://helpch.at/docs/1.8.8/org/bukkit/block/banner/PatternType.html)\
+> 💠 [Minecraft 1.21.10](https://helpch.at/docs/1.21.10/org/bukkit/block/banner/PatternType.html)\
+> Find available colors:\
+> 💠 [Minecraft 1.8.8](https://helpch.at/docs/1.8.8/org/bukkit/DyeColor.html)\
+> 💠 [Minecraft 1.21.10](https://helpch.at/docs/1.21.10/org/bukkit/DyeColor.html)
+
 Tags will appear in the same order of creationg, to create new rewards simply follow the following format:
 ```yaml
 Tags:
