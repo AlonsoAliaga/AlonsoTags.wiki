@@ -17,7 +17,9 @@
 > 💠 [Minecraft 1.21.10](https://helpch.at/docs/1.21.10/org/bukkit/block/banner/PatternType.html)\
 > Find available colors:\
 > 💠 [Minecraft 1.8.8](https://helpch.at/docs/1.8.8/org/bukkit/DyeColor.html)\
-> 💠 [Minecraft 1.21.10](https://helpch.at/docs/1.21.10/org/bukkit/DyeColor.html)
+> 💠 [Minecraft 1.21.10](https://helpch.at/docs/1.21.10/org/bukkit/DyeColor.html)\
+> 
+> 💎 [Use our ChatBot powered by Gemini and convert Banner process to config!](https://gemini.google.com/gem/190RHXPiQFjgC0XKEM_3j5xKtFHEmnz6i?usp=sharing)
 
 Tags will appear in the same order of creationg, to create new rewards simply follow the following format:
 ```yaml
