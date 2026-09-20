@@ -23,6 +23,10 @@
 
 Tags will appear in the same order of creationg, to create new rewards simply follow the following format:
 ```yaml
+#Create as many tags as you want here.
+#Just make sure you FOLLOW the format.
+#Tags will appear in the same order.
+#Read more about commands on https://alonsoaliaga.com/AlonsoTags/command-modifiers
 Tags:
   #Tag identifier. This MUST BE UNIQUE for the same tag.
   #You can setup your tags in one server and then copy tags.yml
@@ -76,15 +80,34 @@ Tags:
     Recognition-title: "&f{COLOR}❤ New player in YourNetwork! ❤"
     #Permission required for this tag. Set to "none" to not require permission.
     Permission: "none"
+    #Permissions type allows you to select the way players are required about permissions to access a tag.
+    #Available types are:
+    # NONE - Uses permission from "Permission" option.
+    # REQUIRE_ALL - Requires all permissions listed in "Permissions" option.
+    # REQUIRE_ONE - Requires at least one permission listed in "Permissions" option.
+    Permission-type: "NONE"
+    Permissions:
+      - "alonsotags.tag.new-tag"
     #Price for the tag. Set to 0 if tag can't be purchased. If permission is "none" too tag will be free.
     Price: 0
     Cost:
-      #Type? Available types: LEVEL,VAULT,TOKEN_MANAGER,PLAYER_POINTS,MATERIAL
+      #Type? Available types: LEVEL,VAULT,TOKEN_MANAGER,PLAYER_POINTS,MATERIAL,PLACEHOLDER
       Type: "VAULT"
       #Material if type is MATERIAL?
       Material: "DIAMOND"
+      #If type is "PLACEHOLDER"
+      #Placeholder to check and compare if player has enough money in its balance
+      Balance-placeholder: "%balance_placeholder%"
+      #Command to run after checking enough funds to take the money.
+      #Available placeholders: {PLAYER}, {UUID}, {PRICE_INT}
+      Command-to-remove: "balance take {PLAYER} {PRICE_INT}"
+      #Not used, but maybe in a future, just in case.
+      Command-to-add: "balance add {PLAYER} {PRICE_INT}"
     #Should this item be unbreakable? (Only available in some versions)
     Unbreakable: false
+    #This is used for %alonsotags_tag_description%
+    Description:
+    - "&7Free tag for all starters."
     Lore:
       Locked:
       - "&7Free tag for all starters."
@@ -117,7 +140,7 @@ Tags:
     Purchase-commands:
       #These commands are run when a tag is purchased! (Free tags are included)
       #Read more about commands on https://alonsoaliaga.com/AlonsoTags/command-modifiers
-     - "[MESSAGE]&aThis is a 'Post' command run before tag is set! (This is a message)"
+     - "[MESSAGE]&aThis is a 'Purchase' command run when tag is purchased! (This is a message)"
     Select-commands:
       #These commands are run BEFORE the tag is changed!
       #Read more about commands on https://alonsoaliaga.com/AlonsoTags/command-modifiers
@@ -126,6 +149,27 @@ Tags:
       #These commands are run AFTER the tag is changed!
       #Read more about commands on https://alonsoaliaga.com/AlonsoTags/command-modifiers
       Post:
-      - "[MESSAGE]&aThis is a 'Post' command run before tag is set! (This is a message)"
+      - "[MESSAGE]&aThis is a 'Post' command run after tag is set! (This is a message)"
+    #This section is under development and will most likely have many many errors.
+    #Use it under your own risk. Report issues on https://alonsoaliaga.com/discord
+    #More information on https://alonsoaliaga.com/AlonsoTags/Custom-fields
+    Custom-fields:
+      prefix:
+        Value: "[Newbie]"
+        Parse: false
+        Formats:
+          Chat: "{VALUE}"
+          Tab: "{VALUE} "
+          Score: "{VALUE}"
+      suffix:
+        Value: "[Nub]"
+        Parse: false
+        Formats:
+          Chat: "{VALUE}"
+          Tab: " {VALUE}"
+          Score: "{VALUE}"
 ```
 Run `/alonsotags reload` and run `/tags` to view new tags!
+
+> [!WARNING]
+> ⚠️ **Some options are only available for Pro version.**
