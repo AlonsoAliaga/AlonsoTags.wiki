@@ -10,5 +10,5 @@ Once you join our Discord server, go to `#bot-commands-🤖` channel, run `!conv
 
 > [!NOTE]
 > Our tool supports **many tags plugins**.\
-> If you find any that is not supported and is publicly available** (plugin or source code)\
+> If you find any that is not supported and is publicly available (plugin or source code)\
 > **Let us know so we can add support for it!**
